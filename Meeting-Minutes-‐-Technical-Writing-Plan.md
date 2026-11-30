@@ -1,0 +1,1 @@
+![Technical Writing Plan Meeting Minutes](https://cdn.discordapp.com/attachments/1571897738264838145/1576966113475039434/20261123_152126.jpg?ex=6b0ed7a4&is=6b0d8624&hm=956371044e15c7a0c12ac52bcf00d72fa1fb682c6b9bb6834a199ccaa2736de0&)
