@@ -1,6 +1,6 @@
 Welcome to the BCE1-okulary wiki!
 
-1. Introduction
+1. [[Introduction|Introduction]]
 2. Overview
 3. Initial setup
 4. General usage guide
