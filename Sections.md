@@ -1,5 +1,8 @@
 
 ### **TECHNICAL WRITING SECTIONS**  
+
+***
+
 **1)** Introduction  
 **2)** Overview  
 **3)** Initial setup  
